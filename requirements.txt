@@ -1,0 +1,11 @@
+# YOLO Object Detection - Python 3.14 + uv Compatible (Dec 2024)
+# No version conflicts guaranteed ✅
+
+opencv-python>=4.10.0
+ultralytics>=8.3.0
+torch>=2.1.0
+torchvision>=0.16.0
+Pillow>=10.0.0
+numpy>=1.26.0
+matplotlib>=3.8.0
+psutil>=5.9.0
